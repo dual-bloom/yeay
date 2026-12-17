@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: bookmarklet-theme-lab
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: LAB_PASSWORD
+        generateValue: true
